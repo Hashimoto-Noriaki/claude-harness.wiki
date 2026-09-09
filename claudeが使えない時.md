@@ -11,12 +11,17 @@ Run the postinstall manually (adjust path for local vs global install):
   node node_modules/@anthropic-ai/claude-code/install.cjs
 
 Or reinstall without --ignore-scripts / --omit=optional.
+
 ```
 
 ### 解決策
 ```
-npm uninstall -g @anthropic-ai/claude-code
-npm install -g @anthropic-ai/claude-code
-nodenv rehash          # shim を貼り直す(これを忘れると古いまま)
-claude --version       # 確認
+~/git/claude-harness/claude-harness (chore/harness) npm install -g @anthropic-ai/claude-code --allow-scripts=@anthropic-ai/claude-code
+
+changed 2 packages in 2s
+~/git/claude-harness/claude-harness (chore/harness) nodenv rehash
+~/git/claude-harness/claude-harness (chore/harness) claude --version
+2.1.266 (Claude Code)
+~/git/claude-harness/claude-harness (chore/harness) 
+~/git/claude-harness/claude-harness (chore/harness) 
 ```
